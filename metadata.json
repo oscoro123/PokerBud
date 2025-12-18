@@ -1,0 +1,5 @@
+{
+  "name": "PokerBud",
+  "description": "En lokal applikation för att tracka poker-cashgames, stackar, profit/loss och specialregler utan att använda google sheets!",
+  "requestFramePermissions": []
+}
